@@ -1,0 +1,12 @@
+playroom/
+│
+└── juego/
+    ├── index.html
+    ├── style.css
+    └── script.js
+
+juego/
+│
+├── manifest.json
+├── service-worker.js
+└── icon.png   (512x512)
